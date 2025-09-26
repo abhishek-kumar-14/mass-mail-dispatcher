@@ -47,15 +47,15 @@ app.post('/send', async (req, res) => {
   const transporter = nodemailer.createTransport({
     service: 'gmail',
     auth: {
-      user: 'codigamerz01@gmail.com',
-      pass: 'odjb laln pdlu lkgf',
+      //user: 'enter your email here',
+      //pass: 'enter your password here',
     },
   });
 
   try {
     const sendEmailPromises = validEmails.map((email) =>
       transporter.sendMail({
-        from: 'codigamerz01@gmail.com',
+        //from: 'enter your email here',
         to: email,
         subject,
         text: message,
